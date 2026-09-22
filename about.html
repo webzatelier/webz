@@ -3,6 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Meet Webz - a team of software developers turning complex business challenges into elegant, secure, scalable applications.">
     <title>About - Webz Software Development</title>
     <link rel="stylesheet" href="styles.css">
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
@@ -16,7 +17,7 @@
             <div class="nav-logo">
                 <h2>Webz</h2>
             </div>
-            <ul class="nav-menu">
+            <ul class="nav-menu" id="nav-menu">
                 <li class="nav-item">
                     <a href="index.html" class="nav-link">Home</a>
                 </li>
@@ -31,11 +32,11 @@
                 </li>
             </ul>
             <a href="contact.html" class="btn btn-primary">Book a Call</a>
-            <div class="hamburger">
+            <button type="button" class="hamburger" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="nav-menu">
                 <span class="bar"></span>
                 <span class="bar"></span>
                 <span class="bar"></span>
-            </div>
+            </button>
         </div>
     </nav>
 
@@ -162,8 +163,9 @@
                 </div>
                 <div class="footer-links">
                     <div class="footer-section">
+                        <h4>Pages</h4>
                         <ul>
-                            <li><a href="#home">Home</a></li>
+                            <li><a href="index.html">Home</a></li>
                             <li><a href="services.html">Services</a></li>
                             <li><a href="about.html">About</a></li>
                             <li><a href="contact.html">Contact</a></li>
@@ -172,11 +174,11 @@
                     <div class="footer-section">
                         <h4>Socials</h4>
                         <div class="social-links">
-                            <a href="https://www.facebook.com/people/Webz/61584317818829/?mibextid=wwXIfr&rdid=UzPCJHHHMSyUnzvu&share_url=https%3A%2F%2Fwww.facebook.com%2Fshare%2F1bAJum4FG5%2F%3Fmibextid%3DwwXIfr" target="_blank"><i class="fab fa-facebook"></i></a>
-                            <a href="https://www.linkedin.com/in/webz-atelier-248851389/" target="_blank"><i class="fab fa-linkedin"></i></a>
-                            <a href="https://www.instagram.com/webzatelier/?utm_source=ig_web_button_share_sheet" target="_blank"><i class="fab fa-instagram"></i></a>
-                            <a href="https://x.com/webzateilier?s=21" target="_blank"><i class="fab fa-x"></i></a>
-                            <a href="https://www.tiktok.com/@webzatelier" target="_blank"><i class="fab fa-tiktok"></i></a>
+                            <a href="https://www.facebook.com/people/Webz/61584317818829/?mibextid=wwXIfr&rdid=UzPCJHHHMSyUnzvu&share_url=https%3A%2F%2Fwww.facebook.com%2Fshare%2F1bAJum4FG5%2F%3Fmibextid%3DwwXIfr" target="_blank" rel="noopener noreferrer" aria-label="Webz on Facebook"><i class="fab fa-facebook"></i></a>
+                            <a href="https://www.linkedin.com/in/webz-atelier-248851389/" target="_blank" rel="noopener noreferrer" aria-label="Webz on LinkedIn"><i class="fab fa-linkedin"></i></a>
+                            <a href="https://www.instagram.com/webzatelier/?utm_source=ig_web_button_share_sheet" target="_blank" rel="noopener noreferrer" aria-label="Webz on Instagram"><i class="fab fa-instagram"></i></a>
+                            <a href="https://x.com/webzateilier?s=21" target="_blank" rel="noopener noreferrer" aria-label="Webz on X"><i class="fab fa-x-twitter"></i></a>
+                            <a href="https://www.tiktok.com/@webzatelier" target="_blank" rel="noopener noreferrer" aria-label="Webz on TikTok"><i class="fab fa-tiktok"></i></a>
                         </div>
                         <a href="contact.html" class="btn btn-primary" style="margin-top: 1rem;">Get in touch</a>
                     </div>
